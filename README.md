@@ -1,4 +1,4 @@
-# CODE-STICKERS-ARENA
+#  "Drone do Melado – O Segredo de Capanema"
 
 # ✨ Visão Geral do Projeto
 "Drone do Melado – O Segredo de Capanema" é um jogo educativo desenvolvido para o Concurso Agrinho 2026, com o tema "Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente". O jogo tem como objetivo valorizar a cidade de Capanema - Paraná, conhecida como a Terra do Melado, destacando a relação entre agricultura, tecnologia, sustentabilidade e preservação ambiental.

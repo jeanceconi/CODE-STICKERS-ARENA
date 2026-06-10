@@ -34,11 +34,16 @@ Textos Legíveis: Utilização de fontes claras, tamanhos adequados e contrastes
 Reinício Rápido: A tecla 'R' permite reiniciar o jogo a qualquer momento, facilitando a experimentação e a recuperação de erros.
 
 # 🛠️ Tecnologias Utilizadas
-HTML: Estrutura base do projeto.
-CSS: Estilização e layout da página.
-JavaScript: Lógica de programação do jogo.
-p5.js: Biblioteca JavaScript para criação de gráficos e interatividade.
-Web Audio API: Para geração de sons procedurais, evitando a necessidade de arquivos de áudio externos.
-localStorage: Para salvar o melhor tempo do jogador.
+* HTML: Estrutura base do projeto.
+
+* CSS: Estilização e layout da página.
+
+* JavaScript: Lógica de programação do jogo.
+
+* p5.js: Biblioteca JavaScript para criação de gráficos e interatividade.
+
+* Web Audio API: Para geração de sons procedurais, evitando a necessidade de arquivos de áudio externos.
+
+* localStorage: Para salvar o melhor tempo do jogador.
 
 # 🔗 Link do Projeto
